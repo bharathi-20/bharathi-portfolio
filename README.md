@@ -1,4 +1,9 @@
-# Bharathi A. — Portfolio website
+# Bharathi's Portfolio
+
+🌐 **Live Portfolio:** [View My Portfolio](https://bharathi-portfolio-nu.vercel.app/)
+
+Welcome to my personal developer portfolio!
+
 
 A responsive, minimal-light personal portfolio built with plain HTML, CSS and JavaScript.
 
